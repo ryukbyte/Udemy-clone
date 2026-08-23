@@ -78,6 +78,14 @@ body {
     color:white;
     padding:10px;
     border-radius: 30px;
+    border: solid purple 1px;
+}
+.categories p:hover{
+    transition:2s;
+    background-color:transparent;
+    color:black;
+    border: solid purple 1px;
+    cursor:pointer;
 }
 .salemage img{
     width:100%;
@@ -91,6 +99,20 @@ body {
     top:300px;
     left:30px;
     padding:20px;
+    animation-name:zoom;
+    animation:duration:2s; 
+    opacity:0;
+    animation-fill-mode:forwards; 
+}
+@keyframes zoom{
+    0%{
+        transfrom:scale(0);
+        opacity:0;
+    }
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
 }
 .salemage__offer__desc{
     margin-top:10px;
