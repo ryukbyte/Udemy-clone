@@ -16,6 +16,9 @@ body {
    border-bottom:solid black 1px;
    gap:10px;
    align-items: center;
+   position:sticky;
+   top:0px;
+   background-color:white;
 }
 .navbar__s1__title{
     color:#6D28D2;
@@ -34,6 +37,7 @@ body {
     width:100%;
     font-size:16px;
     align-items: center;
+    background-color: transparent;
 }
 .navbar__s2 input:focus{
     outline:none; 
@@ -43,6 +47,24 @@ body {
     display:flex;
     gap:10px; 
     align-items: center;
+}
+.mylearning{
+    position: relative;
+    cursor: pointer;
+}
+.mylearning__popup{
+    position:absolute;
+    background-color:palegoldenrod;
+    border: solid black 1px;
+    width:fit-content;
+    border-radius:20px;
+    padding:10px;
+    top:150%;
+    right:0;
+    display:none;
+}
+.mylearning:hover .mylearning__popup{
+    display:block;
 }
 .categories{
     display:flex;
@@ -59,6 +81,19 @@ body {
 }
 .salemage img{
     width:100%;
+}
+.salemage__offer{
+    background-color: purple;
+    color:pink;
+    width:35%;
+    border: solid palegoldenrod 2px;
+    position:absolute;
+    top:300px;
+    left:30px;
+    padding:20px;
+}
+.salemage__offer__desc{
+    margin-top:10px;
 }
 .recommend{
     padding:10px; 
